@@ -2,12 +2,12 @@
 
 ## Adresse IP
 
-- Adresse IP :  192.168.10.42/24
-- Masque : 255.255.0.0
+- Adresse IP : 192.168.10.42/24
+- Masque : 255.255.255.0
 
 ## Passerelle
 
-- Passerelle :
+- Passerelle : 192.168.10.254
 
 ## DNS
 
