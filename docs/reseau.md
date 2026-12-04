@@ -2,13 +2,13 @@
 
 ## Adresse IP
 
-- Adresse IP : à compléter
-- Masque : à compléter
+- Adresse IP :  192.168.10.42/24
+- Masque : 255.255.0.0
 
 ## Passerelle
 
-- Passerelle : à compléter
+- Passerelle :
 
 ## DNS
 
-- Serveur DNS : à compléter
+- Serveur DNS : 8.8.8.8

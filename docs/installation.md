@@ -24,7 +24,7 @@ Configurer une clé SSH sur le PC afin de pouvoir se connecter au Raspberry Pi s
 
 ## 5. Récupération du projet
 
-Depuis le Raspberry Pi, récupérer le dépôt GitHub du projet `poste-collecte`.
+Depuis le Raspberry Pi, récupérer le dépôt GitHub du projet `poste-collect`.
 
 ## 6. Installation du script
 
@@ -39,7 +39,7 @@ chmod +x scripts/etat_systeme.sh
 Exécuter le script en indiquant un dossier de destination pour le rapport :
 
 ```bash
-bash scripts/etat_systeme.sh /tmp
+. etat_systeme.sh ~/poste-collect/scripts
 ```
 
 Le script doit créer un rapport horodaté dans le dossier indiqué et afficher le chemin du fichier créé.
