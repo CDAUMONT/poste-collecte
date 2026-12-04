@@ -3,22 +3,11 @@
 # Vérifier qu'un dossier de destination a été fourni
 if [ -z "$1" ]; then
     echo "Erreur : vous devez indiquer un dossier de destination."
-    exit 1
 fi
 
 DEST="$1"
 
-# Vérifier que le dossier existe
-if [ ! -d "$DEST" ]; then
-    echo "Erreur : le dossier '$DEST' n'existe pas."
-    exit 1
-fi
 
-# Vérifier que le dossier est accessible en écriture
-if [ ! -w "$DEST" ]; then
-    echo "Erreur : le dossier '$DEST' n'est pas accessible en écriture."
-    exit 1
-fi
 
 # Créer le nom du rapport avec la date et l'heure
 DATE=$(date +"%Y%m%d_%H%M%S")
@@ -105,4 +94,3 @@ RAPPORT="$DEST/etat_${DATE}.txt"
 echo "Rapport créé : $RAPPORT"
 
 # Succès
-exit 0
